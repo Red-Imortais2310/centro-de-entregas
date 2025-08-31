@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Centro de Entregas parceiro de Mercado Livre, Amazon, Shopee e outros. Receba e retire suas encomendas com segurança." />
+
+  <title>Centro de Entregas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Centro de Entregas</h1>
+    <nav>
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#parceiros">Parceiros</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Recebemos suas encomendas com segurança</h2>
+    <p>Mercado Livre, Amazon, Shopee e muito mais</p>
+    <button onclick="mostrarAlerta()">Saiba mais</button>
+  </section>
+
+   <!--<div id="contador">
+  <p>📦 Encomendas recebidas hoje: <span id="numero-encomendas">0</span></p>
+  </div>-->
+
+  <section id="rastreio">
+  <h3>🔍 Consulte seu código de rastreio</h3>
+  <form id="form-rastreio" onsubmit="consultarRastreio(event)">
+    <label for="codigo-rastreio" class="sr-only">Código de rastreio</label>
+    <input type="text" id="codigo-rastreio" placeholder="Digite o código de rastreio" required />
+    <button type="submit" class="btn">Consultar</button>
+  </form>
+  <p id="resultado-rastreio"></p>
+</section>
+
+
+
+
+  <section id="servicos">
+    <h3>Serviços</h3>
+    <ul>
+      <li>Recebimento de encomendas</li>
+      <li>Notificação por WhatsApp</li>
+      <li>Retirada com QR Code</li>
+    </ul>
+  </section>
+
+  <section id="parceiros">
+    <h3>Parceiros</h3>
+    <div class="logos">
+      <img src="https://http2.mlstatic.com/static/org-img/homesnw/mercado-libre.png" alt="Mercado Livre" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopee_logo.svg" alt="Shopee" />
+      <img src="https://static.vecteezy.com/system/resources/previews/054/650/813/non_2x/shein-logo-rounded-shein-logo-free-png.png" alt="Shein" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon" />
+    
+    </div>
+  </section>
+
+  <section id="contato">
+  <h3>Fale conosco</h3>
+  
+  <div class="info-contato">
+    <p>📞 <strong>Telefone:</strong> (13) 3221-0000</p>
+    <p>📍 <strong>Endereço:</strong> Rua João Ramalho, 123 – São Vicente, SP</p>
+  </div>
+
+  <form id="form-contato">
+    <input id="nome" type="text" placeholder="Seu nome" required />
+    <input id="email" type="email" placeholder="Seu e-mail" required />
+    <textarea id="mensagem" placeholder="Mensagem" required></textarea>
+    <button type="submit" class="btn">Enviar</button>
+  </form>
+</section>
+  
+  
+
+  <section id="localizacao">
+  <h3>Onde estamos</h3>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+
+  <footer>
+    <p>&copy; 2025 Centro de Entregas. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
